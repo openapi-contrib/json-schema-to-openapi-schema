@@ -21,10 +21,10 @@ jobs:
           fetch-depth: 0
       - name: Install pnpm
         uses: pnpm/action-setup@v6
-      - name: Use Node.js 26.12.1
+      - name: Use Node.js 26.15.1
         uses: actions/setup-node@v6
         with:
-          node-version: "26.12.1"
+          node-version: "26.15.1"
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
       - name: Install dependencies
